@@ -1,3 +1,3 @@
 evidence_id,filename,description,claim_source,status,sha256,repository_path,notes
-JOW-PHOTO-001,1000004584,"Connector-side board photograph: two QSFP-style cages, one RJ45 management jack, two gold coax connectors",boards/a30x/report.md,REFERENCED_NOT_INGESTED,,,Original binary absent from current repository tree and uploaded archive; request exact original file
+JOW-PHOTO-001,1000004584,"Connector-side board photograph: two QSFP-style cages, one RJ45 management jack, two gold coax connectors",boards/a30x/report.md,REFERENCED_NOT_INGESTED,,,NOT FOUND in main and four inspected historical branches; no matching Git-history path; request exact original binary
 JOW-PHOTO-002,1000004585,"AST2500 package marking photograph",boards/a30x/report.md,REFERENCED_NOT_INGESTED,,,Original binary absent from current repository tree and uploaded archive; request exact original file
