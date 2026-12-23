@@ -106,3 +106,8 @@ Run **51267420707** (run number 10) was observed in progress during the initial 
 7. Treat Pico 2 as an isolated auxiliary instrument/controller prototype only; no GPIO is authorized against unknown board signals.
 
 Physical inspection, continuity measurements, powered rail measurements, SPI reads, firmware operations, Pico connections, hardware-in-loop tests and replacement validation: **NOT RUN**.
+
+
+## Intel–NVIDIA–U.S. Government research update
+
+Public primary sources establish that NVIDIA and Intel announced a multi-generation product collaboration on 2025-09-18, including custom Intel x86 CPUs for NVIDIA data-center platforms using NVLink; Intel's SEC filing reports NVIDIA completed its $5.0B Intel share purchase on 2025-12-26. Intel separately documented Xeon 6776P as the host CPU in NVIDIA DGX B300 systems (2025-05-22). Intel and SEC records also document the U.S. government's approximately $8.9B equity agreement announced 2025-08-22, equivalent to 9.9% at announcement, funded by remaining CHIPS Act grants and Secure Enclave program funds. These facts establish corporate/product relationships, not Jowiphon board topology or government control/coordination of the NVIDIA–Intel partnership. Intel is a candidate HOST CPU/platform identity only; host vendor, chipset, PCIe routing, NVLink, GPU/DPU identity and BMC management remain UNKNOWN. See [Intel–NVIDIA–U.S. Government context](../hardware/architecture/intel-nvidia-us-government-context.md). CircuitForge was used as a modeling-scope gate: its current passive/source parser and linear AC MNA cannot validate corporate relationships, PCIe/NVLink protocols, digital buses, board routing, SI/PI or power sequencing. No fabricated netlist or board simulation was created.

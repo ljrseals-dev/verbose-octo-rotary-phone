@@ -101,3 +101,8 @@ CircuitForge's current linear AC analysis is not a validated PCIe, digital-proto
 A HOST↔BMC, HOST↔GPU, HOST↔DPU or BMC↔DPU relationship may be marked VERIFIED only when the evidence record includes exact board revision and device identities (or explicit unresolved identity), interface and endpoints, physical route or mediated topology, signal direction/electrical domain, reset/clock/power dependencies, reproducible raw observation, source hashes and tool/instrument details, conditions, reviewer, and contradictory evidence/limitations.
 
 **Current disposition:** all four relationships remain HYPOTHESIS/UNKNOWN. No board-level connectivity has been verified. Physical tests are NOT RUN.
+
+
+## Intel as the missing host-side relationship — new research lead
+
+Intel is a candidate identity for the unresolved HOST CPU/platform node, not a confirmed intermediary between GPU and DPU. NVIDIA and Intel announced a multi-generation data-center/PC collaboration on 2025-09-18, including custom Intel x86 CPUs for NVIDIA data-center platforms using NVIDIA NVLink; Intel's SEC filing reports that NVIDIA completed its $5.0B Intel share purchase on 2025-12-26. Intel separately documented its Xeon 6776P as the host CPU in NVIDIA DGX B300 systems in May 2025. The U.S. government separately acquired an Intel equity position under the 2025-08-22 agreement. These corporate facts are architecture context only and do not prove Intel silicon, NVLink, PCIe routing or government involvement on Jowiphon. See [Intel–NVIDIA–U.S. Government context](intel-nvidia-us-government-context.md) for primary-source links and the evidence matrix. Current Jowiphon host vendor, chipset, GPU/DPU topology and NVLink presence remain UNKNOWN.
