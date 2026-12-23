@@ -216,6 +216,16 @@ python -m hardware_tools.evidence --help
 
 Passing host tests validates software behavior only. It is not proof that the physical board has been identified, that any signal is safe to connect, or that a replacement board works.
 
+## AST2500-A30X-RE-02 engineering records
+
+The current continuation audit and execution boundaries are documented here:
+
+- [RE-02 repository and engineering audit](docs/AST2500-A30X-RE-02-audit.md) — live Git baseline, evidence-locker review, hardware identity disposition, CircuitForge capability audit and CI evidence.
+- [Safe hardware characterization procedure](hardware/lab/characterization-procedure.md) — staged unpowered inspection, component identification, separately approved powered measurements and bus investigation. All physical stages remain NOT RUN.
+- [CircuitForge board-model gate](circuitforge/board-model/README.md) — current solver scope, unsupported features and an intentionally UNKNOWN power-distribution template.
+
+**Photo ingestion remains blocked:** original binaries `1000004584` and `1000004585` were not found in the audited repository tree. No substitute images or board-specific schematic/netlist have been created. The A30/GA100, BlueField-2, memory and flash identities remain unverified. CircuitForge is not being extended with unvalidated board assumptions.
+
 ## Current completion status
 
 - [x] Initial photographic survey transcribed into the repository.
