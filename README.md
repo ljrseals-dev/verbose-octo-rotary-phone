@@ -79,6 +79,23 @@ flowchart TB
 
 Dashed lines intentionally mean **hypothesized or unknown relationships**, not established electrical nets. The detailed host/BMC/GPU/DPU investigation model, including the BMC↔DPU out-of-band-management hypothesis and evidence gates, is documented in [hardware/architecture/host-bmc-gpu-dpu-relationships.md](hardware/architecture/host-bmc-gpu-dpu-relationships.md).
 
+## Intel–NVIDIA partnership and U.S. government Intel stake — research context
+
+**Research snapshot: 2026-12-23.** Intel is a new lead for identifying the unresolved HOST CPU/platform node. NVIDIA and Intel announced a multi-generation collaboration on September 18, 2025: Intel is to build custom x86 CPUs for NVIDIA data-center platforms using NVIDIA NVLink, and client x86 SoCs integrating NVIDIA RTX GPU chiplets. NVIDIA's $5 billion Intel stock purchase was completed on December 26, 2025, according to Intel's SEC filing. Intel also reported that its Xeon 6776P serves as the host CPU in NVIDIA DGX B300 systems.
+
+Separately, the U.S. government agreed to an approximately $8.9 billion Intel common-stock investment, equivalent to 9.9% at announcement, under an August 22, 2025 agreement. The funding combined $5.7 billion in remaining CHIPS Act grants and $3.2 billion under the Secure Enclave program. This establishes a government equity position in Intel; it does not establish government control of Intel, ownership of NVIDIA, or government orchestration of the NVIDIA–Intel product partnership.
+
+**Jowiphon interpretation:** Intel is now a candidate for the unidentified HOST CPU/platform node. It is not a verified missing physical chip or a proven intermediary between the NVIDIA GPU and DPU. The NVIDIA–Intel partnership and NVLink roadmap do not prove NVLink exists on this board. Host CPU identity, chipset, PCIe topology, DPU identity and BMC management paths remain UNKNOWN until board-specific evidence is obtained.
+
+Primary-source evidence and the CircuitForge capability assessment are recorded in [Intel–NVIDIA–U.S. Government research context](hardware/architecture/intel-nvidia-us-government-context.md). Key source records:
+- [NVIDIA: NVIDIA and Intel collaboration, September 18, 2025](https://nvidianews.nvidia.com/news/nvidia-and-intel-to-develop-ai-infrastructure-and-personal-computing-products)
+- [Intel: Xeon 6776P host CPU in NVIDIA DGX B300, May 22, 2025](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/new-intel-xeon-6-cpus-maximize-gpu-ai-performance.html)
+- [Intel SEC filing: NVIDIA $5 billion share purchase completed December 26, 2025](https://www.sec.gov/Archives/edgar/data/50863/000005086325000204/intc-20251226.htm)
+- [Intel: U.S. government equity agreement, August 22, 2025](https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-and-trump-administration-reach-historic-agreement.html)
+- [Intel SEC filing: U.S. government agreement](https://www.sec.gov/Archives/edgar/data/50863/000005086325000129/intc-20250822.htm)
+
+CircuitForge was used as an engineering-scope gate: corporate and protocol relationships are not electrical netlists. Its existing passive/source netlist and linear AC MNA cannot validate Intel identity, PCIe/NVLink, SMBus/MCTP, board routing, power sequencing or SI/PI. No guessed board circuit or simulation result was created.
+
 ### Jowiphon target architecture (proposed)
 
 ```mermaid
