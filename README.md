@@ -266,7 +266,7 @@ The current continuation audit and execution boundaries are documented here:
 
 This phase adds an educational physics reference and formalizes visual provenance. It does not change the hardware identity disposition or claim a board schematic.
 
-- [Engineering physics and visual architecture guide](docs/JOWIPHON-VISUAL-RE-03-physics.md) — semiconductor switching, CPU/GPU/DPU/BMC roles, PCIe signaling, NVLink distinction, DRAM, power, thermal behavior, and CircuitForge limits.
+- [Engineering physics and visual architecture guide](docs/JOWIPHON-VISUAL-RE-03-physics-and-visual-register.md) — semiconductor switching, CPU/GPU/DPU/BMC roles, PCIe signaling, NVLink distinction, DRAM, power, thermal behavior, and CircuitForge limits.
 - [AI-generated concept image register](docs/images/concepts/README.md) — five planned concept subjects, provenance rules, and binary-ingestion status.
 - [Physical photo evidence search result](docs/images/evidence/README.md) — original-photo search result and evidence requirements.
 - [External visual reference register](docs/images/reference/README.md) — Tom's Hardware/HP attribution and non-redistribution boundary.
