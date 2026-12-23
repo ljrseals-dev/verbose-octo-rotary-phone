@@ -1,0 +1,2 @@
+signal_id,connector_id,pin_or_pad,signal_name,status,direction,voltage_domain,measured_min_v,measured_max_v,ownership,evidence_id,method,notes
+SIG-0001,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,none,none,Placeholder only; replace after evidence is acquired

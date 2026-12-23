@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "project": "AST2500-A30X-RE-01",
+  "status": "NOT_ACQUIRED",
+  "devices": [],
+  "acquisitions": [],
+  "policy": {
+    "read_only": true,
+    "writes_permitted": false,
+    "erase_permitted": false,
+    "external_power_injection_permitted": false
+  },
+  "notes": [
+    "Template only; no flash device has been identified.",
+    "Do not add a dump until identity, voltage, pinout, bus ownership, and isolation are reviewed."
+  ]
+}
