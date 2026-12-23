@@ -49,3 +49,8 @@ Each stage needs tests before claiming implementation. Do not duplicate the exis
 ## Explicit non-capabilities
 
 This model is not a switching converter, semiconductor, thermal, electromagnetic, PCIe, QSFP, DDR/HBM or signal-integrity simulator. It cannot establish electrical compatibility or validate the board.
+
+
+## Host/BMC/GPU/DPU relationship model
+
+CircuitForge must not turn the conceptual host/BMC/GPU/DPU diagram into a board netlist. Treat HOST↔BMC, HOST↔GPU, HOST↔DPU and BMC↔DPU as unresolved interface contracts until board-specific evidence establishes endpoints, physical or mediated topology, electrical domains, direction and dependencies. The BMC↔DPU out-of-band management path (candidate SMBus/MCTP/PLDM/NC-SI) is a research hypothesis only. The alternative—BMC manages host platform while DPU is independently managed—remains open. Keep unknown rails/nodes UNKNOWN rather than assigning zero or typical values. See hardware/architecture/host-bmc-gpu-dpu-relationships.md. Existing linear AC MNA is not a PCIe, protocol, power-sequencing, thermal or SI/PI validation tool.
