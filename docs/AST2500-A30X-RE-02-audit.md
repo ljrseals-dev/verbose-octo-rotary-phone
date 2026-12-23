@@ -89,7 +89,7 @@ GitHub Actions run **51267099579** (run number 9), job **158362745032**, complet
 - `python -m hardware_tools.evidence verify --root .`: PASS evidence locker: manifest and raw files match.
 - `python -m pytest -q`: **37 passed in 0.56s**.
 
-Run **51267420707** (run number 10) was observed in progress during the audit; it is not counted as a completed result here. Workflow validates metadata and runs host tests; it does not perform hardware validation, circuit simulation acceptance, documentation link checking or physical photo review.
+Run **51267420707** (run number 10) was observed in progress during the initial audit; it is not used as an acceptance result. The new branch workflow run **51267605236** (run number 15), job **158364404259**, completed successfully on head `d13744dcbc0c0bda3e5ea7d2d331ccea657394ab`. It passed component/signal/backup metadata validation, raw evidence manifest verification, and `python -m pytest -q` (**37 passed in 0.42s**). Workflow validates metadata and runs host tests; it does not perform hardware validation, circuit simulation acceptance, documentation link checking or physical photo review.
 
 ## Acceptance blockers and next evidence requests
 
