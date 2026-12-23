@@ -1,0 +1,2 @@
+pico_header_pin,rp2350_gpio,function,board_signal,status,voltage_domain,interface_protection,evidence_id,notes
+UNASSIGNED,UNASSIGNED,USB_CDC_ONLY,none,UNKNOWN,USB_only,USB_cable_only,none,No Pico GPIO assigned to donor board

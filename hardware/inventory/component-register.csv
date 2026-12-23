@@ -1,0 +1,13 @@
+component_id,domain,description,quantity,status,marking_or_value,evidence_id,evidence_location,notes
+BMC-001,management,ASPEED AST2500 management controller,1,OBSERVED,AST2500 marking reported,PHOTO-1000004585,photo absent from baseline Git tree,Reported observation; image pending independent review
+CONN-001,network,QSFP-style cages,2,OBSERVED,visual form only,PHOTO-1000004584,photo absent from baseline Git tree,Connector family and lane mapping unverified
+CONN-002,management,RJ45 management connector,1,OBSERVED,visual form only,PHOTO-1000004584,photo absent from baseline Git tree,PHY path unknown
+CONN-003,RF,Coaxial connectors,2,OBSERVED,gold coax connectors,PHOTO-1000004584,photo absent from baseline Git tree,Function and impedance unknown
+DPU-001,compute,Claimed NVIDIA BlueField-2 DPU,1,INFERRED,package marking unavailable,CLAIM-A30X-001,boards/a30x/inventory.csv,Confirm with marking and board identity
+GPU-001,compute,Claimed NVIDIA GA100-class GPU,1,INFERRED,package marking unavailable,CLAIM-A30X-002,boards/a30x/inventory.csv,Exact product and memory configuration unconfirmed
+FLASH-001,storage,GPU firmware SPI NOR,UNKNOWN,EXPECTED,manufacturer part voltage capacity unknown,REQ-FLASH-001,not acquired,Existence and ownership unverified
+FLASH-002,storage,BMC or DPU firmware flash,UNKNOWN,UNKNOWN,manufacturer part voltage capacity unknown,REQ-FLASH-002,not acquired,Count and topology unknown
+MEM-001,memory,BMC and DPU DRAM devices,UNKNOWN,UNKNOWN,markings and topology unknown,REQ-MEM-001,not acquired,Population not established
+STOR-001,storage,DPU eMMC,UNKNOWN,EXPECTED,part number and presence unknown,REQ-STOR-001,not acquired,Expected only if exact SKU documentation matches
+POWER-001,power,Voltage regulators and power stages,UNKNOWN,UNKNOWN,part markings and rails unknown,REQ-PWR-001,not acquired,No rail values asserted
+MOD-001,modification,Raspberry Pi Pico 2 controller,1,OBSERVED,model/revision needs photo confirmation,PHOTO-PICO-001,photo absent from baseline Git tree,No board interface authorized
