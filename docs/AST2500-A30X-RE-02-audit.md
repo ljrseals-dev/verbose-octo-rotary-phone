@@ -67,6 +67,10 @@ Not implemented or not established by this audit:
 
 The AC solver is not a board power solver. A solver feature expansion is deferred until its requirements and regression tests can be isolated from the existing filter-design behavior.
 
+## Host/BMC/GPU/DPU relationship hypothesis
+
+The working model keeps HOST↔BMC, HOST↔GPU and HOST↔DPU as unresolved relationships. A central question is whether the AST2500 has an out-of-band management path to the DPU (candidate SMBus/MCTP/PLDM/NC-SI or vendor-specific interface), or whether the BMC manages only the host platform while the DPU is independently managed. This is a hypothesis, not a discovered Jowiphon connection. Candidate PCIe, LPC/eSPI, SMBus/I²C, GPIO, SPI, clock, reset and power relationships require board-specific evidence. The detailed model, confidence vocabulary, safe investigation sequence and acceptance criteria are in [host/BMC/GPU/DPU relationship hypothesis](../hardware/architecture/host-bmc-gpu-dpu-relationships.md). All relationships remain HYPOTHESIS/UNKNOWN; physical tests are NOT RUN.
+
 ## Component identity disposition
 
 | Item | Current disposition | Evidence needed to promote |
