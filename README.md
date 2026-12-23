@@ -77,7 +77,7 @@ flowchart TB
   COAX -. "not traced" .-> HOST
 ```
 
-Dashed lines intentionally mean **hypothesized or unknown relationships**, not established electrical nets.
+Dashed lines intentionally mean **hypothesized or unknown relationships**, not established electrical nets. The detailed host/BMC/GPU/DPU investigation model, including the BMC↔DPU out-of-band-management hypothesis and evidence gates, is documented in [hardware/architecture/host-bmc-gpu-dpu-relationships.md](hardware/architecture/host-bmc-gpu-dpu-relationships.md).
 
 ### Jowiphon target architecture (proposed)
 
