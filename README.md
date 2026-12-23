@@ -258,3 +258,34 @@ The current continuation audit and execution boundaries are documented here:
 - [ ] Replacement board schematic/PCB independently reviewed.
 
 **Current status: DOCUMENTATION / SOFTWARE FOUNDATION. HARDWARE VALIDATION PENDING. NOT FABRICATION-READY.**
+
+
+---
+
+## JOWIPHON-VISUAL-RE-03 — Visual architecture and engineering physics
+
+This phase adds an educational physics reference and formalizes visual provenance. It does not change the hardware identity disposition or claim a board schematic.
+
+- [Engineering physics and visual architecture guide](docs/JOWIPHON-VISUAL-RE-03-physics.md) — semiconductor switching, CPU/GPU/DPU/BMC roles, PCIe signaling, NVLink distinction, DRAM, power, thermal behavior, and CircuitForge limits.
+- [AI-generated concept image register](docs/images/concepts/README.md) — five planned concept subjects, provenance rules, and binary-ingestion status.
+- [Physical photo evidence search result](docs/images/evidence/README.md) — original-photo search result and evidence requirements.
+- [External visual reference register](docs/images/reference/README.md) — Tom's Hardware/HP attribution and non-redistribution boundary.
+
+### Physical photographs — search result
+
+**NOT FOUND**: the repository's recursive `main` tree and the four inspected historical engineering/evidence branches contain no image files. Git history path queries for `1000004584` and `1000004585` returned no commits. The survey still refers to these files, but the actual bytes were unavailable for visual inspection. They remain `NOT FOUND`, not verified photographs.
+
+### Concept artwork — separate from evidence
+
+The concept-art directory is reserved for AI-generated illustrations. The generated images from this ChatGPT execution are not yet committed as repository binaries because the available GitHub write interface in this session does not expose a binary image upload operation. No broken image links or fabricated placeholders have been added. The asset register records the five intended illustrations and the remaining ingestion step. Every concept must carry the mandatory disclaimer.
+
+### CircuitForge boundary
+
+CircuitForge remains restricted to its documented supported linear network model and evidence-backed inputs. No Jowiphon netlist was fabricated or simulated. PCIe/NVLink, digital bus behavior, component identity, PCB routing, switching power sequencing, SI/PI, and thermal performance remain outside the current validation claims.
+
+### Visual validation and physical test status
+
+- README relative links to the new text documentation are intended to resolve from the repository root; GitHub rendering must be checked after the PR is created.
+- Original hardware photo inspection: **NOT RUN — originals NOT FOUND**.
+- Board-level electrical simulation: **NOT RUN — no verified netlist or measured values**.
+- Physical hardware inspection, powered measurements, thermal tests, PCIe/NVLink tests: **NOT RUN**.
