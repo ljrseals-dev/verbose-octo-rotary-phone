@@ -21,7 +21,7 @@ Repository = "https://github.com/Ljrseals-dev/reimagined-spoon"
 Issues = "https://github.com/Ljrseals-dev/reimagined-spoon/issues"
 
 [tool.setuptools]
-packages = ["circuitforge"]
+packages = ["circuitforge", "hardware_tools"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
