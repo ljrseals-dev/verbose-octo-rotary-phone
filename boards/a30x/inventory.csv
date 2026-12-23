@@ -1,0 +1,20 @@
+group,item,qty,confidence,evidence
+on-card,ASPEED AST2500 board management controller,1,0.95,marking read in photo 1000004585
+on-card,QSFP-style network cage ports,2,0.9,seen in photo 1000004584
+on-card,RJ45 management jack,1,0.95,seen in photo 1000004584
+on-card,Gold coax connectors,2,0.85,seen in photo 1000004584
+on-card,NVIDIA BlueField-2 DPU,1,0.75,inferred from A30X identification; marking not visible
+on-card,NVIDIA GA100 GPU package with 24 GB HBM2e,1,0.75,inferred from A30X identification; not separately purchasable
+on-card,SPI NOR flash (GPU VBIOS),1,0.5,expected; part number and size unread
+on-card,SPI flash for BMC and DPU,,0.4,expected; count and part numbers unread
+on-card,DRAM for DPU and BMC,,0.4,expected; count and part numbers unread
+on-card,eMMC storage for DPU,,0.4,expected; part number unread
+on-card,Voltage regulators and passives,,0.3,visible but values and part numbers unreadable
+mod,Raspberry Pi Pico 2,1,0.8,board seen in photos; Pico 2 version per press reports
+mod,Fine enamelled wire and Kapton tape,,0.9,seen in photos
+buy,Used NVIDIA A30X (donor card),1,1.0,needed for the mod
+buy,Raspberry Pi Pico 2,1,0.8,mod controller
+buy,Enamelled wire; Kapton tape; flux,1,0.9,mod supplies
+buy,Microscope; fine-tip soldering station; multimeter; oscilloscope,1,1.0,bench tools
+buy,SPI flash programmer with 1.8 V adapter,1,0.7,firmware backup; check chip voltage first
+buy,Server airflow or ducted fan,1,1.0,card is passively cooled
